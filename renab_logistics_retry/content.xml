@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="renab_logistics_retry" name="Renab's Logistics Optimization - Trader Retry Fix" author="Renab" version="010" date="2026-12-18" save="false" description="Restores the 15 to 30 second station trader retry interval in V1024 Logistics Optimization 1.08.">
+  <dependency id="ws_3496466928" version="108" optional="false" name="V1024 - Logistics Optimization"/>
+</content>

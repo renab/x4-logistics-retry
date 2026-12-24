@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<diff>
+  <!-- V1024 1.08 writes Min twice. Only rename the second Min on this idle call. -->
+  <replace sel='/aiscript[@name="trade.find.commander"]/attention/actions/run_script[@name="&apos;move.idle&apos;"]/param[@name="Min"][2][@value="30s"]/@name'>Max</replace>
+</diff>
